@@ -4,6 +4,12 @@
     <title>Desert &amp; Drinks POS</title>
     <!-- Newest version first. Items are added by tool/release.sh in the app project. -->
     <item>
+      <title>Version 3.0.4 (29)</title>
+      <description>استرجاع فاتورة كاملة من فواتير الوردية الحالية بضغطة واحدة (مرة واحدة لكل فاتورة) | Refund a whole invoice from the current shift's receipts in one tap (once per invoice)</description>
+      <pubDate>Wed, 02 Dec 2026 15:14:15 GMT</pubDate>
+      <enclosure url="https://github.com/amr-alawaad99/drinks-pos-releases/releases/download/v3.0.4/DnD-3.0.4.apk" sparkle:version="3.0.4" sparkle:os="android" type="application/vnd.android.package-archive" />
+    </item>
+    <item>
       <title>Version 3.0.3 (28)</title>
       <description>تحسينات عامة. هذا الإصدار يعمل مع السيرفر فقط (تمت إزالة وضع «هذا الجهاز فقط»).</description>
       <pubDate>Wed, 02 Dec 2026 14:36:18 GMT</pubDate>
